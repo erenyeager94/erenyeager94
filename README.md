@@ -4,7 +4,7 @@
 
 </div>
 
-<p align="center"><img src="./assets/eren.gif" width="170" alt="animated avatar"/></p>
+<p align="center"><img src="./assets/eren.gif" width="470" alt="animated avatar"/></p>
 
 <div align="center">
 
