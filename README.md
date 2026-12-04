@@ -1,6 +1,24 @@
 <div align="center">
 
-<p align="center"><img src="./assets/profile-card.svg" width="100%" alt="profile card"/></p>
+<table width="100%">
+<tr>
+<td width="38%" align="center" valign="middle">
+<img src="./assets/eren.gif" width="210" alt="animated profile"/>
+</td>
+<td valign="middle">
+<h2><img src="https://img.shields.io/badge/-Eren-EF4444?style=flat-square&labelColor=2B1A1A" alt="Eren"/></h2>
+<p><b>Frontend &amp; Full-Stack Developer</b></p>
+<p><code>@erenyeager94</code></p>
+<p><code>PHP</code> &middot; <code>JavaScript</code> &middot; <code>Python</code> &middot; <code>React</code> &middot; <code>MySQL</code> &middot; <code>MongoDB</code></p>
+<p>Building clean, fast web applications.</p>
+<p>
+<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/[linkedin]"><img src="https://img.shields.io/badge/LinkedIn-EF4444?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:[your@email.com]"><img src="https://img.shields.io/badge/Email-F87171?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+</td>
+</tr>
+</table>
 
 </div>
 
