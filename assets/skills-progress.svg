@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Skill progress">
+  <defs>
+    <linearGradient id="bar1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#5eead4"/></linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
+    <linearGradient id="bar3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="bar4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#fbbf24"/></linearGradient>
+    <linearGradient id="bar5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ef4444"/><stop offset="100%" stop-color="#f87171"/></linearGradient>
+    <linearGradient id="bar6" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#34d399"/></linearGradient>
+    <style>
+      .bar { transform-origin: left; animation: grow 1.2s cubic-bezier(.2,.8,.2,1) both; }
+      @keyframes grow { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+    </style>
+  </defs>
+  <rect width="900" height="420" rx="18" fill="#0f172a"/>
+  <g font-family="Inter, Segoe UI, sans-serif" fill="#e2e8f0" font-size="17" font-weight="600">
+    <!-- JavaScript 92% -->
+    <text x="30" y="48">JavaScript</text><text x="850" y="48" text-anchor="end" fill="#5eead4">92%</text>
+    <rect x="30" y="60" width="840" height="12" rx="6" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="30" y="60" width="772.8" height="12" rx="6" fill="url(#bar1)" style="animation-delay:.05s"/>
+    <!-- React 82% -->
+    <text x="30" y="112">React</text><text x="850" y="112" text-anchor="end" fill="#60a5fa">82%</text>
+    <rect x="30" y="124" width="840" height="12" rx="6" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="30" y="124" width="688.8" height="12" rx="6" fill="url(#bar2)" style="animation-delay:.12s"/>
+    <!-- PHP 85% -->
+    <text x="30" y="176">PHP</text><text x="850" y="176" text-anchor="end" fill="#a78bfa">85%</text>
+    <rect x="30" y="188" width="840" height="12" rx="6" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="30" y="188" width="714" height="12" rx="6" fill="url(#bar3)" style="animation-delay:.19s"/>
+    <!-- Python 78% -->
+    <text x="30" y="240">Python</text><text x="850" y="240" text-anchor="end" fill="#fbbf24">78%</text>
+    <rect x="30" y="252" width="840" height="12" rx="6" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="30" y="252" width="655.2" height="12" rx="6" fill="url(#bar4)" style="animation-delay:.26s"/>
+    <!-- MySQL 80% -->
+    <text x="30" y="304">MySQL</text><text x="850" y="304" text-anchor="end" fill="#f87171">80%</text>
+    <rect x="30" y="316" width="840" height="12" rx="6" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="30" y="316" width="672" height="12" rx="6" fill="url(#bar5)" style="animation-delay:.33s"/>
+    <!-- HTML5 / CSS3 90% -->
+    <text x="30" y="368">HTML5 &amp; CSS3</text><text x="850" y="368" text-anchor="end" fill="#34d399">90%</text>
+    <rect x="30" y="380" width="840" height="12" rx="6" fill="rgba(255,255,255,0.08)"/>
+    <rect class="bar" x="30" y="380" width="756" height="12" rx="6" fill="url(#bar6)" style="animation-delay:.4s"/>
+  </g>
+</svg>
