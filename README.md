@@ -4,15 +4,13 @@
 
 </div>
 
+<p align="center"><img src="./assets/eren.gif" width="170" alt="animated avatar"/></p>
+
 <div align="center">
 
 ![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=700&color=14B8A6&center=true&vCenter=true&width=560&lines=Frontend+%2B+Full-Stack+Developer;Building+clean%2C+fast+web+apps;PHP+%7C+JS+%7C+Python+%7C+React;MySQL+%7C+MongoDB)
 
 </div>
-
-<p align="center">
-<img src="./assets/eren.gif" width="180" alt="animated avatar"/>
-</p>
 
 ---
 
@@ -27,14 +25,7 @@
 
 ## 🧰 Tech Stack
 
-**Frontend**  
-`JavaScript` · `React` · `HTML5` · `CSS3`
-
-**Backend**  
-`PHP` · `Python` · `MySQL` · `MongoDB`
-
-**Tools**  
-`Git` · `GitHub` · `VS Code`
+<p align="center"><img src="./assets/skills.svg" width="100%" alt="JavaScript React HTML5 CSS3 PHP Python MySQL MongoDB Git GitHub VS Code"/></p>
 
 ---
 
@@ -61,6 +52,4 @@
 
 - GitHub: [@erenyeager94](https://github.com/erenyeager94)
 
----
-
-<p align="center"><i>“Simplicity is the soul of efficiency.”</i></p>
+<p align="center"><img src="./assets/footer.svg" width="100%" alt="Simplicity is the soul of efficiency."/></p>
