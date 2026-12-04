@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="./assets/profile-card.svg" width="100%" alt="Eren - Frontend and Full-Stack Developer"/>
+<!-- BANNER: agar red-profile-card.svg zyada pasand ho to file ka naam yahan badal do -->
+<img src="./assets/hacker-banner.svg" width="100%" alt="Eren - Frontend and Full-Stack Developer"/>
 
 <table width="100%">
 <tr>
@@ -15,9 +16,9 @@
 <p>Building clean, fast web applications.</p>
 <p>
 <a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<!-- CHANGE: replace YOUR-LINKEDIN-ID with your real LinkedIn id, or delete this whole <a> line -->
+<!-- CHANGE: YOUR-LINKEDIN-ID badlo ya poori <a> line delete karo -->
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-EF4444?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<!-- CHANGE: replace with your real email, or delete this whole <a> line -->
+<!-- CHANGE: apna real email likho ya poori <a> line delete karo -->
 <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-F87171?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 </td>
@@ -32,10 +33,22 @@
 
 ## 🧑‍💻 About Me
 
+<table width="100%">
+<tr>
+<td valign="middle">
+
 - 💼 Frontend and full-stack web developer
 - 🛠️ Working with **PHP, JavaScript, Python, React, MySQL and MongoDB**
-- 🌱 Currently improving: writing cleaner code and shipping faster <!-- CHANGE: put something specific you're learning right now -->
+- 🌱 Currently improving: cleaner code and faster shipping <!-- CHANGE: yahan kuch specific likho jo abhi seekh rahe ho -->
 - 🤝 Open to collaborating on interesting projects
+
+</td>
+<td width="35%" align="center" valign="middle">
+<!-- GIF: hacker.gif pasand na aaye to hacker1.gif ya lose_hacker.gif try karo (sirf ek hi rakho) -->
+<img src="./assets/hacker.gif" width="240" alt="hacker animation"/>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -43,7 +56,7 @@
 
 <p align="center"><img src="./assets/skills.svg" width="100%" alt="JavaScript React HTML5 CSS3 PHP Python MySQL MongoDB Git GitHub VS Code"/></p>
 
-<!-- OPTIONAL: skills-progress.svg ke percentages kuch log fake maante hain. Chaho to is line ko delete kar do. -->
+<!-- OPTIONAL: percentages ko kuch log fake maante hain, chaho to is line ko delete kar do -->
 <p align="center"><img src="./assets/skills-progress.svg" width="100%" alt="skill progress"/></p>
 
 ---
@@ -69,7 +82,7 @@ A **PHP + MySQL** API and wallet platform with a secure admin panel, user panel,
 
 `PHP` `MySQL` `AJAX` `REST API`
 
-> 🔒 Source code is private. <!-- CHANGE: agar iska ek chhota public demo/sample repo banao to yahan link laga dena -->
+> 🔒 Source code is private. <!-- CHANGE: agar chhota public demo repo banao to yahan link laga do -->
 
 ---
 
@@ -77,7 +90,6 @@ A **PHP + MySQL** API and wallet platform with a secure admin panel, user panel,
 
 <p align="center">
 <a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<!-- CHANGE: same LinkedIn / Email links as at the top -->
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-EF4444?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-F87171?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
