@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Eren - Frontend and Full-Stack Developer"/>
+<p align="center"><img src="./assets/profile-card.svg" width="100%" alt="profile card"/></p>
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ---
 
-<p align="center"><img src="./assets/profile-card.svg" width="100%" alt="profile card"/></p>
+
 
 ---
 
