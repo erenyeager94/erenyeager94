@@ -1,4 +1,9 @@
-# Hi, I'm Eren 👋
+<div align="center">
+
+<img src="./assets/banner.svg" width="100%" alt="Eren ? Frontend & Full-Stack Developer"/>
+
+</div>
+
 
 **Frontend & Full-Stack Developer** — I build clean, fast web applications with modern tools.
 
