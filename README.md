@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Eren ? Frontend & Full-Stack Developer"/>
+<img src="./assets/banner.svg" width="100%" alt="Eren - Frontend and Full-Stack Developer"/>
 
 </div>
 
