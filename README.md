@@ -1,87 +1,77 @@
 <div align="center">
 
-<img src="./assets/hacker-banner.svg" width="100%" alt="Red Hacker Banner" />
+# Hi, I'm Eren 👋
 
-<br><br>
+**Frontend & Full-Stack Developer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=34&duration=2300&pause=700&color=FF0033&center=true&vCenter=true&width=1000&height=70&lines=%3E+INITIALIZING+YEAGER.EXE...;%3E+FRONTEND+DEVELOPER;%3E+PHP+%7C+JAVASCRIPT+%7C+PYTHON;%3E+REACT+%7C+MYSQL+%7C+MONGODB;%3E+SYSTEM+ONLINE" alt="Typing Animation" />
+I build clean, fast web applications with modern tools.
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=erenyeager94&label=PROFILE%20VIEWS&color=ff0033&style=for-the-badge" alt="Profile Views" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/erenyeager94?label=FOLLOWERS&style=for-the-badge&color=ff0033&labelColor=050000" alt="Followers" />
-&nbsp;
-<img src="https://img.shields.io/github/stars/erenyeager94?label=STARS&style=for-the-badge&color=ff0033&labelColor=050000" alt="Stars" />
-
-<br><br>
-
-<img src="./assets/eren.gif" width="100%" alt="Hacker GIF" />
-
-<br><br>
-
-<img src="./assets/red-profile-card.svg" width="100%" alt="Profile Card" />
+[![Followers](https://img.shields.io/github/followers/erenyeager94?label=Followers&style=flat-square&color=0d9488)](https://github.com/erenyeager94)
+[![Stars](https://img.shields.io/github/stars/erenyeager94?label=Stars&style=flat-square&color=1e3a8a)](https://github.com/erenyeager94)
+[![Profile Views](https://komarev.com/ghpvc/?username=erenyeager94&label=Profile%20Views&color=0d9488&style=flat-square)](https://github.com/erenyeager94)
 
 </div>
 
-<br>
+---
+
+## 🧑‍💻 About Me
+
+- 💼 Focused on **frontend development** and **full-stack** web apps
+- 🛠️ Comfortable across **PHP · JavaScript · Python** and **React · MySQL · MongoDB**
+- 🌱 Always learning and shipping better, cleaner code
+- 🤝 Open to collaboration on interesting projects
+
+---
+
+## 🧰 Tech Stack
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6)
+
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-111827?style=for-the-badge&logo=php&logoColor=777BB4)
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB)
+![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS%20Code-111827?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<h2>⚡ TECH STACK</h2>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,php,python,sass,mysql,mongodb,linux,git,github,vscode&theme=dark" alt="Tech Stack" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&theme=dark&hide_border=true&title_color=14b8a6&icon_color=1e3a8a" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&theme=dark&hide_border=true&title_color=14b8a6" alt="Top Languages" />
 
 </div>
 
-<br>
+---
+
+## 🚀 Featured Project
+
+**[goldeapi](https://github.com/erenyeager94/goldeapi)** — A PHP + MySQL API & wallet platform: secure admin panel, user panel, wallet, payment approvals, AJAX, clean URLs and security. _(private)_
+
+---
+
+## 📫 Connect
+
+- GitHub: [@erenyeager94](https://github.com/erenyeager94)
+
+---
 
 <div align="center">
 
-<h2>📊 GITHUB STATS</h2>
-
-<a href="https://github.com/erenyeager94">
-<img
-width="48%"
-src="https://github-stats-extended.vercel.app/api?username=erenyeager94&show_icons=true&locale=en&theme=radical&hide_border=true&bg_color=000000&title_color=ff0033&icon_color=ff0033&text_color=ffffff"
-alt="GitHub Stats"
-/>
-</a>
-
-<a href="https://github.com/erenyeager94">
-<img
-width="48%"
-src="https://streak-stats.demolab.com?user=erenyeager94&theme=radical&hide_border=true&background=000000&ring=ff0033&fire=ff0033&currStreakLabel=ff0033&sideLabels=ffffff&dates=ffffff"
-alt="GitHub Streak"
-/>
-</a>
-
-<br><br>
-
-<a href="https://github.com/erenyeager94">
-<img
-width="55%"
-src="https://github-stats-extended.vercel.app/api/top-langs?username=erenyeager94&layout=compact&theme=radical&hide_border=true&bg_color=000000&title_color=ff0033&text_color=ffffff&langs_count=8"
-alt="Top Languages"
-/>
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-
-
-</div>
-
-<br><br>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=26&duration=2600&pause=900&color=FF0033&center=true&vCenter=true&width=850&height=60&lines=%3E+CONNECTION+CLOSED...;%3E+SYSTEM+LOGOUT+SUCCESSFUL" alt="Footer Typing" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:000000,50:5c0012,100:ff0033&section=footer" width="100%" alt="Footer" />
+*“Simplicity is the soul of efficiency.”*
 
 </div>
