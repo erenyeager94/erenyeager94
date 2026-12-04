@@ -1,5 +1,7 @@
 <div align="center">
 
+<p align="center"><img src="./assets/profile-card.svg" width="100%" alt="profile card"/></p>
+
 <table width="100%">
 <tr>
 <td width="38%" align="center" valign="middle">
