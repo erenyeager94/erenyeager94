@@ -14,6 +14,10 @@
 
 ---
 
+<p align="center"><img src="./assets/profile-card.svg" width="100%" alt="profile card"/></p>
+
+---
+
 ## 🧑‍💻 About Me
 
 - 💼 Focused on **frontend development** and **full-stack** web apps
@@ -28,6 +32,8 @@
 <p align="center"><img src="./assets/skills.svg" width="100%" alt="JavaScript React HTML5 CSS3 PHP Python MySQL MongoDB Git GitHub VS Code"/></p>
 
 ---
+
+<p align="center"><img src="./assets/skills-progress.svg" width="100%" alt="skill progress"/></p>
 
 ## 📊 GitHub Stats
 
