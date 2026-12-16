@@ -1,29 +1,26 @@
-
+ 
 <div align="center">
 
 <img src="./assets/hacker-banner.svg" width="100%" alt="Eren Banner"/>
 
 <br/>
 
-<img src="./assets/eren.gif" width="190" alt="Eren Avatar"/>
+<img src="./assets/eren.gif" width="350" alt="Eren Avatar"/>
 
-# EREN
+<h1>EREN</h1>
+
 ### `Frontend Developer` • `Full-Stack Developer`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=EF4444&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub;Frontend+%2B+Full-Stack+Developer;Turning+Ideas+Into+Code;Building+Something+Extraordinary" />
 
 <p>
-  <img src="https://img.shields.io/badge/Username-erenyeager94-111827?style=for-the-badge&logo=github&logoColor=EF4444"/>
-  <img src="https://img.shields.io/badge/Status-Coding-111827?style=for-the-badge&logo=visualstudiocode&logoColor=14B8A6"/>
+<img src="https://img.shields.io/badge/Username-erenyeager94-111827?style=for-the-badge&logo=github&logoColor=EF4444"/>
+<img src="https://img.shields.io/badge/Status-Coding-111827?style=for-the-badge&logo=visualstudiocode&logoColor=14B8A6"/>
 </p>
 
 <p>
-  <a href="https://github.com/erenyeager94">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
+<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 </p>
 
 </div>
@@ -32,9 +29,9 @@
 
 ## 👨‍💻 ABOUT ME
 
-<table>
+<table width="100%">
 <tr>
-<td width="60%" valign="top">
+<td width="60%" valign="middle">
 
 ### Hello, I'm Eren!
 
@@ -65,7 +62,7 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark"/>
 
 </div>
 
@@ -89,15 +86,9 @@
 
 ## 🚀 FEATURED PROJECT
 
-<table>
-<tr>
-<td width="100%">
-
 ### 🔥 goldeapi
 
 **PHP + MySQL API & Wallet Platform**
-
-A web-based platform featuring:
 
 - 🔐 Secure Admin Panel
 - 👤 User Dashboard
@@ -106,13 +97,9 @@ A web-based platform featuring:
 - ⚡ AJAX Interactions
 - 🔗 Clean URL Structure
 
-**Technologies:** `PHP` `MySQL` `AJAX` `REST API`
+`PHP` `MySQL` `AJAX` `REST API`
 
-<sub>🔒 Source code is currently private.</sub>
-
-</td>
-</tr>
-</table>
+> 🔒 Source code is currently private.
 
 ---
 
@@ -130,17 +117,11 @@ A web-based platform featuring:
 
 <div align="center">
 
-<a href="https://github.com/erenyeager94">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 
-<a href="mailto:YOUR-EMAIL@example.com">
-<img src="https://img.shields.io/badge/Email-EF4444?style=for-the-badge&logo=gmail"/>
-</a>
+<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EF4444?style=for-the-badge&logo=gmail"/></a>
 
 <br/><br/>
 
