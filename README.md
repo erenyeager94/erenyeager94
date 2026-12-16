@@ -1,97 +1,153 @@
+
 <div align="center">
 
-<!-- BANNER: agar red-profile-card.svg zyada pasand ho to file ka naam yahan badal do -->
-<img src="./assets/hacker-banner.svg" width="100%" alt="Eren - Frontend and Full-Stack Developer"/>
+<img src="./assets/hacker-banner.svg" width="100%" alt="Eren Banner"/>
 
-<table width="100%">
-<tr>
-<td width="38%" align="center" valign="middle">
-<img src="./assets/eren.gif" width="210" alt="Eren animated avatar"/>
-</td>
-<td valign="middle">
-<h2>Eren</h2>
-<p><b>Frontend &amp; Full-Stack Developer</b></p>
-<p><code>@erenyeager94</code></p>
-<p><code>PHP</code> &middot; <code>JavaScript</code> &middot; <code>Python</code> &middot; <code>React</code> &middot; <code>MySQL</code> &middot; <code>MongoDB</code></p>
-<p>Building clean, fast web applications.</p>
+<br/>
+
+<img src="./assets/eren.gif" width="190" alt="Eren Avatar"/>
+
+# EREN
+### `Frontend Developer` • `Full-Stack Developer`
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=EF4444&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub;Frontend+%2B+Full-Stack+Developer;Turning+Ideas+Into+Code;Building+Something+Extraordinary" />
+
 <p>
-<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<!-- CHANGE: YOUR-LINKEDIN-ID badlo ya poori <a> line delete karo -->
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-EF4444?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<!-- CHANGE: apna real email likho ya poori <a> line delete karo -->
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-F87171?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Username-erenyeager94-111827?style=for-the-badge&logo=github&logoColor=EF4444"/>
+  <img src="https://img.shields.io/badge/Status-Coding-111827?style=for-the-badge&logo=visualstudiocode&logoColor=14B8A6"/>
 </p>
-</td>
-</tr>
-</table>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=700&color=14B8A6&center=true&vCenter=true&width=560&lines=Frontend+%2B+Full-Stack+Developer;Building+clean%2C+fast+web+apps;PHP+%7C+JS+%7C+Python+%7C+React;MySQL+%7C+MongoDB" alt="typing animation"/>
+<p>
+  <a href="https://github.com/erenyeager94">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 ABOUT ME
 
-<table width="100%">
+<table>
 <tr>
-<td valign="middle">
+<td width="60%" valign="top">
 
-- 💼 Frontend and full-stack web developer
-- 🛠️ Working with **PHP, JavaScript, Python, React, MySQL and MongoDB**
-- 🌱 Currently improving: cleaner code and faster shipping <!-- CHANGE: yahan kuch specific likho jo abhi seekh rahe ho -->
-- 🤝 Open to collaborating on interesting projects
+### Hello, I'm Eren!
+
+- 💻 Frontend & Full-Stack Developer
+- 🚀 Building modern web applications
+- 🧠 Learning and exploring new technologies
+- ⚡ Interested in clean UI and backend systems
+- 🤝 Open to interesting collaborations
+
+**Current Focus:** Building better projects and improving my development skills.
 
 </td>
-<td width="35%" align="center" valign="middle">
-<!-- GIF: hacker.gif pasand na aaye to hacker1.gif ya lose_hacker.gif try karo (sirf ek hi rakho) -->
-<img src="./assets/hacker.gif" width="240" alt="hacker animation"/>
+<td width="40%" align="center">
+
+<img src="./assets/hacker.gif" width="260" alt="Hacker Animation"/>
+
 </td>
 </tr>
 </table>
 
 ---
 
-## 🧰 Tech Stack
+## ⚡ TECH STACK
 
-<p align="center"><img src="./assets/skills.svg" width="100%" alt="JavaScript React HTML5 CSS3 PHP Python MySQL MongoDB Git GitHub VS Code"/></p>
+<div align="center">
 
-<!-- OPTIONAL: percentages ko kuch log fake maante hain, chaho to is line ko delete kar do -->
-<p align="center"><img src="./assets/skills-progress.svg" width="100%" alt="skill progress"/></p>
+<img src="./assets/skills.svg" width="100%" alt="Tech Stack"/>
 
----
+<br/><br/>
 
-## 📊 GitHub Stats
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark" />
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&theme=dark&hide_border=true&title_color=EF4444&icon_color=14B8A6" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&theme=dark&hide_border=true&title_color=EF4444" alt="Top Languages"/>
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=erenyeager94&theme=dark&hide_border=true&ring=14B8A6&fire=EF4444&currStreakLabel=14B8A6" alt="GitHub Streak"/>
-</p>
+</div>
 
 ---
 
-## 🚀 Featured Project
+## 📊 GITHUB ANALYTICS
 
-### goldeapi
+<div align="center">
 
-A **PHP + MySQL** API and wallet platform with a secure admin panel, user panel, wallet system, payment approvals, AJAX interactions and clean URLs.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&theme=dark&hide_border=true&title_color=EF4444&icon_color=14B8A6"/>
 
-`PHP` `MySQL` `AJAX` `REST API`
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&theme=dark&hide_border=true&title_color=EF4444"/>
 
-> 🔒 Source code is private. <!-- CHANGE: agar chhota public demo repo banao to yahan link laga do -->
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=erenyeager94&theme=dark&hide_border=true&ring=EF4444&fire=14B8A6&currStreakLabel=EF4444"/>
+
+</div>
 
 ---
 
-## 📫 Connect
+## 🚀 FEATURED PROJECT
 
-<p align="center">
-<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-EF4444?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-F87171?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<table>
+<tr>
+<td width="100%">
 
-<p align="center"><img src="./assets/footer.svg" width="100%" alt="Simplicity is the soul of efficiency."/></p>
+### 🔥 goldeapi
+
+**PHP + MySQL API & Wallet Platform**
+
+A web-based platform featuring:
+
+- 🔐 Secure Admin Panel
+- 👤 User Dashboard
+- 💰 Wallet Management System
+- 💳 Payment Approval System
+- ⚡ AJAX Interactions
+- 🔗 Clean URL Structure
+
+**Technologies:** `PHP` `MySQL` `AJAX` `REST API`
+
+<sub>🔒 Source code is currently private.</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎯 CURRENT GOALS
+
+- Building full-stack applications
+- Improving PHP and JavaScript
+- Exploring React and Python
+- Learning better software architecture
+- Creating useful real-world projects
+
+---
+
+## 📬 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/erenyeager94">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR-EMAIL@example.com">
+<img src="https://img.shields.io/badge/Email-EF4444?style=for-the-badge&logo=gmail"/>
+</a>
+
+<br/><br/>
+
+<img src="./assets/footer.svg" width="100%" alt="Footer"/>
+
+### `Code. Create. Innovate.`
+
+<sub>Thanks for visiting my profile! ⭐</sub>
+
+</div>
