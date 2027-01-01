@@ -2,24 +2,24 @@
 
 <div align="center">
 
-<img src="./assets/hacker-banner.svg" width="100%" alt="The Yeager — developer banner" />
+<img src="./assets/hacker-banner.svg" width="100%" alt="The Yeager developer banner" />
 
 <br /><br />
 
-<img src="./assets/eren.gif" width="260" alt="The Yeager profile animation" />
+<img src="./assets/eren.gif" width="190" alt="The Yeager profile animation" />
 
 # THE YEAGER
 
 ### Frontend & Full-Stack Developer
 
-*Turning ideas into clean, responsive and useful digital experiences.*
+**Building websites, creative applications and useful digital experiences.**
 
 <br />
 
-<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<a href="mailto:eren13yeager9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email" /></a>
-<a href="https://www.instagram.com/the_yeager_010/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" alt="Instagram" /></a>
-<a href="https://www.facebook.com/profile.php?id=61598572700008"><img src="https://img.shields.io/badge/Facebook-Connect-0866FF?style=for-the-badge&logo=facebook" alt="Facebook" /></a>
+<a href="https://github.com/erenyeager94">GitHub</a> ·
+<a href="mailto:eren13yeager9@gmail.com">Email</a> ·
+<a href="https://www.instagram.com/the_yeager_010/">Instagram</a> ·
+<a href="https://www.facebook.com/profile.php?id=61598572700008">Facebook</a>
 
 </div>
 
@@ -27,60 +27,80 @@
 
 ## 👨‍💻 About Me
 
-I'm **The Yeager** — a developer who enjoys building websites, experimenting with code and turning concepts into working projects.
+Hi, I'm **The Yeager** — a developer who enjoys turning ideas into real projects. I work across frontend development, Python applications and creative coding.
 
-- 💻 Focus: Frontend and full-stack development
-- 🎨 Interested in clean UI, responsive design and smooth user experiences
-- ⚙️ Enjoy building practical projects and learning new technologies
-- 🚀 Always improving through hands-on development
+- 🌐 Building responsive websites and interactive web experiences.
+- 🐍 Creating Python desktop applications, automation and visual projects.
+- 💡 Exploring AI-assisted development and practical AI-powered ideas.
+- 📚 Learning new tools, improving code quality and building through hands-on projects.
 
-## 🧰 Tech Stack & Tools
+## 🧠 AI & Development Workflow
 
-<div align="center">
+I use **AI tools such as ChatGPT** as a development assistant to:
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark&perline=6" width="78%" alt="Technologies and development tools" />
+- Brainstorm ideas and plan project features.
+- Understand errors and debug code.
+- Explore approaches, review logic and improve documentation.
+- Speed up repetitive development tasks while testing and validating the final code myself.
 
-</div>
+## 🛠️ Languages & Technologies
 
----
+**Programming languages**
+- Python
+- JavaScript
+- C++
+- PHP
+- HTML5
+- CSS3
 
-## 📊 GitHub Dashboard
-
-<div align="center">
-
-### Contribution Streak
-
-<img src="https://streak-stats.demolab.com?user=erenyeager94&theme=github-dark-blue&hide_border=true&border_radius=12" width="82%" alt="GitHub contribution streak" />
-
-### GitHub Statistics
-
-<img src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&cache_seconds=86400" width="82%" alt="GitHub statistics for public repositories" />
-
-### Most Used Languages
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&langs_count=6&card_width=420&theme=github_dark&hide_border=true&cache_seconds=86400" width="68%" alt="Most used programming languages" />
-
-### Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=erenyeager94&theme=github-compact&hide_border=true&radius=10&area=true" width="92%" alt="GitHub contribution activity graph" />
-
-</div>
+**Tools & areas of interest**
+- Git and GitHub
+- Visual Studio Code
+- Responsive Web Design
+- Desktop Application Development
+- OpenCV, Pygame and Manim
+- AI-assisted Development
 
 ---
 
-## 🤝 Connect With Me
+## 🚀 Featured Projects
+
+| Project | Description | Main language |
+|---|---|---|
+| [AURAVISION](https://github.com/erenyeager94/AURAVISION) | Real-time AI cinematic aura visualization engine. | JavaScript |
+| [SOUL EYES](https://github.com/erenyeager94/soul-eyes) | Creative visual project combining code and vision. | Python |
+| [ALFAAZ](https://github.com/erenyeager94/alfaaz) | A shayari and creative expression website. | JavaScript |
+| [LINKDOWN](https://github.com/erenyeager94/LINKDOWN) | Desktop application for downloading and managing media. | Python |
+| [CPP-Tutorial](https://github.com/erenyeager94/CPP-Tutorial) | C++ programming practice, OOP concepts and learning projects. | C++ |
+| [College Coaching Website](https://github.com/erenyeager94/college-coaching-website) | Responsive coaching institute demo website. | HTML, CSS, JavaScript |
+| [GHOSTSHELL](https://github.com/erenyeager94/GHOSTSHELL) | PHP-based project. | PHP |
+| [MANIM](https://github.com/erenyeager94/MANIM) | Animated Hello World project using Manim Community Edition. | Python |
+
+[Explore all my public repositories →](https://github.com/erenyeager94?tab=repositories)
+
+---
+
+## 📈 GitHub Contributions
+
+My live contribution calendar, activity timeline, repository list and pinned projects are displayed directly on my GitHub profile.
+
+**[View my GitHub contribution graph and activity →](https://github.com/erenyeager94)**
+
+> Note: GitHub's contribution graph is generated by GitHub itself. No third-party stats images are used here, so this README will not show broken stats cards.
+
+## 📬 Contact
+
+- **Email:** [eren13yeager9@gmail.com](mailto:eren13yeager9@gmail.com)
+- **Instagram:** [@the_yeager_010](https://www.instagram.com/the_yeager_010/)
+- **Facebook:** [The Yeager](https://www.facebook.com/profile.php?id=61598572700008)
+- **GitHub:** [@erenyeager94](https://github.com/erenyeager94)
+
+---
 
 <div align="center">
 
-<a href="mailto:eren13yeager9@gmail.com">Email</a> ·
-<a href="https://www.instagram.com/the_yeager_010/">Instagram</a> ·
-<a href="https://www.facebook.com/profile.php?id=61598572700008">Facebook</a> ·
-<a href="https://github.com/erenyeager94">GitHub</a>
+**CODE · CREATE · LEARN · BUILD**
 
-<br /><br />
-
-**CODE • CREATE • IMPROVE**
-
-<sub>Thanks for visiting my profile — keep building.</sub>
+<sub>Thanks for visiting my GitHub profile.</sub>
 
 </div>
