@@ -16,10 +16,10 @@
 
 <br />
 
-<a href="https://github.com/erenyeager94">GitHub</a> ·
-<a href="mailto:eren13yeager9@gmail.com">Email</a> ·
-<a href="https://www.instagram.com/the_yeager_010/">Instagram</a> ·
-<a href="https://www.facebook.com/profile.php?id=61598572700008">Facebook</a>
+<a href="mailto:eren13yeager9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/the_yeager_010/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/profile.php?id=61598572700008"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
@@ -65,10 +65,10 @@ I use **AI tools such as ChatGPT** as a development assistant to:
 
 <div align="center">
 
-<a href="mailto:eren13yeager9@gmail.com">Email</a> ·
-<a href="https://www.instagram.com/the_yeager_010/">Instagram</a> ·
-<a href="https://www.facebook.com/profile.php?id=61598572700008">Facebook</a> ·
-<a href="https://github.com/erenyeager94">GitHub</a>
+<a href="mailto:eren13yeager9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/the_yeager_010/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/profile.php?id=61598572700008"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br /><br />
 
