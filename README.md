@@ -1,134 +1,78 @@
- 
+<!-- Profile README for @erenyeager94 -->
+
 <div align="center">
 
-<img src="./assets/hacker-banner.svg" width="100%" alt="Eren Banner"/>
+<img src="./assets/hacker-banner.svg" width="100%" alt="The Yeager — developer banner" />
 
-<br/>
+<br />
 
-<img src="./assets/eren.gif" width="350" alt="Eren Avatar"/>
+<img src="./assets/eren.gif" width="220" alt="The Yeager profile animation" />
 
-<h1>EREN</h1>
+# The Yeager
 
-### `Frontend Developer` • `Full-Stack Developer`
+**Frontend & Full-Stack Developer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=EF4444&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub;Frontend+%2B+Full-Stack+Developer;Turning+Ideas+Into+Code;Building+Something+Extraordinary" />
+Building clean, responsive web experiences and practical software.
 
-<p>
-<img src="https://img.shields.io/badge/Username-erenyeager94-111827?style=for-the-badge&logo=github&logoColor=EF4444"/>
-<img src="https://img.shields.io/badge/Status-Coding-111827?style=for-the-badge&logo=visualstudiocode&logoColor=14B8A6"/>
-</p>
+<br />
 
-<p>
-<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-</p>
+<a href="https://github.com/erenyeager94">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="mailto:eren13yeager9@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.instagram.com/the_yeager_010/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://www.facebook.com/profile.php?id=61598572700008">
+  <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## About
 
-<table width="100%">
-<tr>
-<td width="60%" valign="middle">
+Hi, I'm **The Yeager** — a developer interested in building useful, well-structured digital experiences.
 
-### Hello, I'm Eren!
+- Focused on frontend and full-stack development.
+- Interested in clean interfaces, responsive layouts, and practical functionality.
+- Continuously learning, experimenting, and improving through projects.
 
-- 💻 Frontend & Full-Stack Developer
-- 🚀 Building modern web applications
-- 🧠 Learning and exploring new technologies
-- ⚡ Interested in clean UI and backend systems
-- 🤝 Open to interesting collaborations
-
-**Current Focus:** Building better projects and improving my development skills.
-
-</td>
-<td width="40%" align="center">
-
-<img src="./assets/hacker.gif" width="260" alt="Hacker Animation"/>
-
-</td>
-</tr>
-</table>
-
----
-
-## ⚡ TECH STACK
+## Technologies
 
 <div align="center">
 
-<img src="./assets/skills.svg" width="100%" alt="Tech Stack"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, PHP, Python, React, MySQL, MongoDB, Git, GitHub and VS Code" />
 
 </div>
 
----
-
-## 📊 GITHUB ANALYTICS
+## GitHub activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&theme=dark&hide_border=true&title_color=EF4444&icon_color=14B8A6"/>
+<img src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&theme=github_dark&hide_border=true" width="100%" alt="GitHub statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&theme=dark&hide_border=true&title_color=EF4444"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=erenyeager94&theme=dark&hide_border=true&ring=EF4444&fire=14B8A6&currStreakLabel=EF4444"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&theme=github_dark&hide_border=true" width="100%" alt="Most used programming languages" />
 
 </div>
 
----
+## Contact
 
-## 🚀 FEATURED PROJECT
+For collaboration or project-related conversations:
 
-### 🔥 goldeapi
-
-**PHP + MySQL API & Wallet Platform**
-
-- 🔐 Secure Admin Panel
-- 👤 User Dashboard
-- 💰 Wallet Management System
-- 💳 Payment Approval System
-- ⚡ AJAX Interactions
-- 🔗 Clean URL Structure
-
-`PHP` `MySQL` `AJAX` `REST API`
-
-> 🔒 Source code is currently private.
+- **Email:** [eren13yeager9@gmail.com](mailto:eren13yeager9@gmail.com)
+- **Instagram:** [@the_yeager_010](https://www.instagram.com/the_yeager_010/)
+- **Facebook:** [The Yeager](https://www.facebook.com/profile.php?id=61598572700008)
 
 ---
-
-## 🎯 CURRENT GOALS
-
-- Building full-stack applications
-- Improving PHP and JavaScript
-- Exploring React and Python
-- Learning better software architecture
-- Creating useful real-world projects
-
----
-
-## 📬 CONNECT WITH ME
 
 <div align="center">
 
-<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
+**Code · Create · Improve**
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EF4444?style=for-the-badge&logo=gmail"/></a>
-
-<br/><br/>
-
-<img src="./assets/footer.svg" width="100%" alt="Footer"/>
-
-### `Code. Create. Innovate.`
-
-<sub>Thanks for visiting my profile! ⭐</sub>
+<sub>Thanks for visiting my profile.</sub>
 
 </div>
