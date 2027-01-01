@@ -17,8 +17,8 @@ jobs:
         with:
           github_user_name: erenyeager94
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%2300d4ff
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2300d4ff
+            dist/github-contribution-grid-snake.svg?color_snake=%23ff0000
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ff0000
 
       - uses: peaceiris/actions-gh-pages@v3
         with:
