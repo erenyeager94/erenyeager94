@@ -4,75 +4,83 @@
 
 <img src="./assets/hacker-banner.svg" width="100%" alt="The Yeager — developer banner" />
 
+<br /><br />
+
+<img src="./assets/eren.gif" width="260" alt="The Yeager profile animation" />
+
+# THE YEAGER
+
+### Frontend & Full-Stack Developer
+
+*Turning ideas into clean, responsive and useful digital experiences.*
+
 <br />
 
-<img src="./assets/eren.gif" width="220" alt="The Yeager profile animation" />
-
-# The Yeager
-
-**Frontend & Full-Stack Developer**
-
-Building clean, responsive web experiences and practical software.
-
-<br />
-
-<a href="https://github.com/erenyeager94">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:eren13yeager9@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://www.instagram.com/the_yeager_010/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://www.facebook.com/profile.php?id=61598572700008">
-  <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-</a>
+<a href="https://github.com/erenyeager94"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="mailto:eren13yeager9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email" /></a>
+<a href="https://www.instagram.com/the_yeager_010/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" alt="Instagram" /></a>
+<a href="https://www.facebook.com/profile.php?id=61598572700008"><img src="https://img.shields.io/badge/Facebook-Connect-0866FF?style=for-the-badge&logo=facebook" alt="Facebook" /></a>
 
 </div>
 
 ---
 
-## About
+## 👨‍💻 About Me
 
-Hi, I'm **The Yeager** — a developer interested in building useful, well-structured digital experiences.
+I'm **The Yeager** — a developer who enjoys building websites, experimenting with code and turning concepts into working projects.
 
-- Focused on frontend and full-stack development.
-- Interested in clean interfaces, responsive layouts, and practical functionality.
-- Continuously learning, experimenting, and improving through projects.
+- 💻 Focus: Frontend and full-stack development
+- 🎨 Interested in clean UI, responsive design and smooth user experiences
+- ⚙️ Enjoy building practical projects and learning new technologies
+- 🚀 Always improving through hands-on development
 
-## Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, PHP, Python, React, MySQL, MongoDB, Git, GitHub and VS Code" />
-
-</div>
-
-## GitHub activity
+## 🧰 Tech Stack & Tools
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&theme=github_dark&hide_border=true" width="100%" alt="GitHub statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&theme=github_dark&hide_border=true" width="100%" alt="Most used programming languages" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark&perline=6" width="90%" alt="Technologies and development tools" />
 
 </div>
-
-## Contact
-
-For collaboration or project-related conversations:
-
-- **Email:** [eren13yeager9@gmail.com](mailto:eren13yeager9@gmail.com)
-- **Instagram:** [@the_yeager_010](https://www.instagram.com/the_yeager_010/)
-- **Facebook:** [The Yeager](https://www.facebook.com/profile.php?id=61598572700008)
 
 ---
 
+## 📊 GitHub Dashboard
+
 <div align="center">
 
-**Code · Create · Improve**
+### Contribution Streak
 
-<sub>Thanks for visiting my profile.</sub>
+<img src="https://streak-stats.demolab.com?user=erenyeager94&theme=github-dark-blue&hide_border=true&border_radius=12" width="95%" alt="GitHub contribution streak" />
+
+### GitHub Statistics
+
+<img src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&border_radius=12" width="95%" alt="GitHub stats including commits and contributions" />
+
+### Most Used Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&langs_count=8&theme=github_dark&hide_border=true&border_radius=12" width="95%" alt="Most used programming languages" />
+
+### Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=erenyeager94&theme=github-compact&hide_border=true&radius=10&area=true" width="100%" alt="GitHub contribution activity graph" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="mailto:eren13yeager9@gmail.com">Email</a> ·
+<a href="https://www.instagram.com/the_yeager_010/">Instagram</a> ·
+<a href="https://www.facebook.com/profile.php?id=61598572700008">Facebook</a> ·
+<a href="https://github.com/erenyeager94">GitHub</a>
+
+<br /><br />
+
+**CODE • CREATE • IMPROVE**
+
+<sub>Thanks for visiting my profile — keep building.</sub>
 
 </div>
