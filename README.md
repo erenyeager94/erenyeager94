@@ -61,6 +61,18 @@
 
 </div>
 
+## 🐍 𝑪𝒐𝒏𝒕𝒓𝒊𝒃𝒖𝒕𝒊𝒐𝒏 𝑺𝒏𝒂𝒌𝒆
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erenyeager94/erenyeager94/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/erenyeager94/erenyeager94/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/erenyeager94/erenyeager94/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
 ## 📬 𝑪𝒐𝒏𝒕𝒂𝒄𝒕
 
 <div align="center">
