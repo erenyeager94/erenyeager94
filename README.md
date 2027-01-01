@@ -6,7 +6,7 @@
 
 <br /><br />
 
-<img src="./assets/eren.gif" width="450" alt="The Yeager animated profile artwork" />
+<img src="./assets/eren.gif" width="600" alt="The Yeager animated profile artwork" />
 
 # 𝑻𝑯𝑬 𝒀𝑬𝑨𝑮𝑬𝑹
 
