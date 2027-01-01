@@ -38,7 +38,7 @@ I'm **The Yeager** — a developer who enjoys building websites, experimenting w
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark&perline=6" width="90%" alt="Technologies and development tools" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,mysql,mongodb,git,github,vscode&theme=dark&perline=6" width="78%" alt="Technologies and development tools" />
 
 </div>
 
@@ -50,19 +50,19 @@ I'm **The Yeager** — a developer who enjoys building websites, experimenting w
 
 ### Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=erenyeager94&theme=github-dark-blue&hide_border=true&border_radius=12" width="95%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=erenyeager94&theme=github-dark-blue&hide_border=true&border_radius=12" width="82%" alt="GitHub contribution streak" />
 
 ### GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&border_radius=12" width="95%" alt="GitHub stats including commits and contributions" />
+<img src="https://github-readme-stats.vercel.app/api?username=erenyeager94&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&cache_seconds=86400" width="82%" alt="GitHub statistics for public repositories" />
 
 ### Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&langs_count=8&theme=github_dark&hide_border=true&border_radius=12" width="95%" alt="Most used programming languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erenyeager94&layout=compact&langs_count=6&card_width=420&theme=github_dark&hide_border=true&cache_seconds=86400" width="68%" alt="Most used programming languages" />
 
 ### Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=erenyeager94&theme=github-compact&hide_border=true&radius=10&area=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=erenyeager94&theme=github-compact&hide_border=true&radius=10&area=true" width="92%" alt="GitHub contribution activity graph" />
 
 </div>
 
